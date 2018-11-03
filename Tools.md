@@ -1,6 +1,9 @@
-To facilitate management and inspection of the [[lab network|Network]] and any containers running on your machine, Dab provides access to various tools with both web and terminal interfaces.
+To facilitate management and inspection of the [[lab network|Network]] and any
+containers running on your machine, Dab provides access to various tools with
+both web and terminal interfaces.
 
-For the most up to date list execute `dab tools list` so at time of writing that would give a list such as the following:
+For the most up to date list execute `dab tools list` so at time of writing
+that would give a list such as the following:
 
 ```
       TOOL | DESCRIPTION
@@ -20,7 +23,9 @@ chronograf | Chronograf metrics explorer from the TICK stack
 watchtower | Watches labelled container images for updates and applies them
 ```
 
-The `dab tools` subcommand namespace consists of various subcommands, as per convention, these can be listed by executing `dab tools --help` which at time of writing would give:
+The `dab tools` subcommand namespace consists of various subcommands, as per
+convention, these can be listed by executing `dab tools --help` which at time
+of writing would give:
 
 ```
 Usage:
@@ -42,10 +47,20 @@ SUBCOMMAND | DESCRIPTION
    version | Display dab and docker information
 ```
 
-Some of these subcommands target only one tool container and some can (or must) work with all tools. For example you can only get the exposed web address (if any) for a tool by executing `dab tools address` whereas you can destroy a specific tool's and its data by passing its name to `dab tools destroy` but giving no tool name will destroy all tools.
+Some of these subcommands target only one tool container and some can (or must)
+work with all tools. For example you can only get the exposed web address (if
+any) for a tool by executing `dab tools address` whereas you can destroy a
+specific tool's and its data by passing its name to `dab tools destroy` but
+giving no tool name will destroy all tools.
 
-For the tools that only provide a cli interface you will most likely want to use `dab tools run` rather than `dab tools start` as you might for a web service, this keeps the process attached to your terminal allowing you to interact with it.
+For the tools that only provide a cli interface you will most likely want to
+use `dab tools run` rather than `dab tools start` as you might for a web
+service, this keeps the process attached to your terminal allowing you to
+interact with it.
 
-Most tools can have their version customized by defining an environment variable such as `DAB_TOOLS_GRAFANA_TAG` to a valid docker tag for the [official grafana docker image](https://hub.docker.com/r/grafana/grafana).
+Most tools can have their version customized by defining an environment
+variable such as `DAB_TOOLS_GRAFANA_TAG` to a valid docker tag for the
+[official grafana docker image](https://hub.docker.com/r/grafana/grafana).
 
-Tools can be updated via `dab tools update` which will pull images and the  attempt to build them.
+Tools can be updated via `dab tools update` which will pull images and the
+attempt to build them.
