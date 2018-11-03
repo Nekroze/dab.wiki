@@ -27,7 +27,7 @@ Dab has three distinct components that updated in various, mostly automatic, way
 
 First there is the [Dab wrapper script][3] which you download to install. This
 script is designed to rarely need to be changed, however on the rare occasion
-it is neccesary dab will alert you to this with a warning that the wrapper is
+it is necessary dab will alert you to this with a warning that the wrapper is
 out of date. To update the wrapper script simply repeat the same steps you used
 to install Dab.
 
