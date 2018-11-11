@@ -1,7 +1,7 @@
 ## Dependencies
 
 Dab uses a small POSIX compliant shell script that should run on any UNIX like
-operating system such as any linux.  This script requires [Docker][1] as it
+operating system such as any linux. This script requires [Docker][1] as it
 quickly executes a container for the rest of Dab's execution. This means that
 you need not install any other dependencies than a running [Docker][1] daemon
 and this script as everything else is self contained in the [Dab docker
